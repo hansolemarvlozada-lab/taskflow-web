@@ -1,0 +1,1 @@
+export default {async redirects(){return [{source:"/user",destination:"/user/index.html",permanent:false},{source:"/admin",destination:"/admin/index.html",permanent:false}]}};
